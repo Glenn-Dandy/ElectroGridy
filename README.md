@@ -4,6 +4,8 @@
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 [![Snap Store](https://img.shields.io/badge/Snap%20Store-electrogridy-82BEA0?logo=snapcraft)](https://snapcraft.io/electrogridy)
 
+![ElectroGridy](docs/screenshot.png)
+
 **[Deutsch](#deutsch) · [English](#english)**
 
 ## Deutsch
